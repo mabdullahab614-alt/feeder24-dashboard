@@ -1,0 +1,4 @@
+data/train/
+app_outputs/
+fix.py
+__pycache__/
