@@ -8,7 +8,7 @@
 <br/>
 
 <!-- Animated typing subtitle -->
-<a href="https://YOUR-APP-NAME.streamlit.app">
+<a href="https://feeder24-control-room.streamlit.app/">
 <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=700&size=18&pause=800&color=F5B72A&center=true&vCenter=true&width=700&lines=Next-day+demand+forecast+for+40+feeders;Trip+risk+for+every+6-hour+block;Fair+load-shedding+plan+with+peak-first+logic;LightGBM+models+under+3+MB+in+total;Runs+on+any+folder+with+the+test+layout;Desktop+%7C+Tablet+%7C+Phone+ready" alt="Features"/>
 </a>
 
